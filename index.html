@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arquitectura de videojuegos</title>
+<meta name="description" content="Arquitectura de videojuegos I y II: patrones, recursos, física, rendimiento, organización de proyectos, multiplataforma, sistemas e IA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-text">
+    <p class="by">Docente: Ingeniero de Software Andres Felipe Osorio Quintero</p>
+    <h1>Arquitectura de videojuegos</h1>
+    <p class="lead">Cómo se organiza un juego por dentro: código, recursos, física, rendimiento y sistemas. Explora cada módulo, prueba los ejemplos y experimenta con un motor de física en vivo.</p>
+    <nav class="jump" aria-label="Módulos">
+      <a href="#m1">Arquitectura de videojuegos I</a>
+      <a href="#m2">Arquitectura de videojuegos II</a>
+    </nav>
+  </div>
+  <div class="game-wrap">
+    <canvas id="game" width="480" height="300" aria-label="Simulación de física: toca para crear bolas que rebotan y chocan"></canvas>
+    <p class="game-hud">Objetos <b id="n">0</b> &nbsp; Comprobaciones por cuadro <b id="chk">0</b> &nbsp; <span>Toca o haz clic para crear bolas</span></p>
+    <div class="tools"><button type="button" id="gridBtn">Cuadrícula espacial: apagada</button><button type="button" id="fill">Agregar 40</button><button type="button" id="clear">Limpiar</button></div>
+  </div>
+</header>
+<main id="app"></main>
+<footer>
+  <a class="cta" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">Visita mis cursos completo</a>
+  <p>Ingeniero de Software Andres Felipe Osorio Quintero</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
